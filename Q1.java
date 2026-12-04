@@ -1,7 +1,7 @@
 public class StudentDetails {
     public static void main(String[] args) {
         
-        String studentName;
+        String studentName
         int rollNumber;
         double mathMarks;
         double scienceMarks;
@@ -18,6 +18,6 @@ public class StudentDetails {
         System.out.println("Roll Number: " + rollNumber);
         System.out.println("Math: " + mathMarks);
         System.out.println("Science: " + scienceMarks);
-        System.out.println("English: " + englishMarks);
+        System.out.println("English: " + englishMarks)
     }
 }
